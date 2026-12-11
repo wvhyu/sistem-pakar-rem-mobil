@@ -44,7 +44,7 @@ function dashboardCount(int $value): string { return number_format($value, 0, ',
   <p>Ringkasan Sistem Pakar Diagnosis Kerusakan Rem Mobil.</p>
   <section class="dashboard-grid">
     <article class="panel stat"><span>Gejala Aktif</span><strong><?= dashboardCount($stats['gejala']) ?></strong><a href="data_gejala.php">Kelola gejala →</a></article>
-    <article class="panel stat"><span>Jenis Kerusakan Aktif</span><strong><?= dashboardCount($stats['kerusakan']) ?></strong><span>Data kerusakan</span></article>
+    <article class="panel stat"><span>Jenis Kerusakan Aktif</span><strong><?= dashboardCount($stats['kerusakan']) ?></strong><a href="data_kerusakan.php">Kelola kerusakan →</a></article>
     <article class="panel stat"><span>Aturan Aktif</span><strong><?= dashboardCount($stats['aturan']) ?></strong><a href="basis_aturan.php">Kelola aturan →</a></article>
     <article class="panel stat"><span>Total Konsultasi</span><strong><?= dashboardCount($stats['konsultasi']) ?></strong><span>Riwayat konsultasi</span></article>
   </section>
