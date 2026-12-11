@@ -46,7 +46,7 @@ function dashboardCount(int $value): string { return number_format($value, 0, ',
     <article class="panel stat"><span>Gejala Aktif</span><strong><?= dashboardCount($stats['gejala']) ?></strong><a href="data_gejala.php">Kelola gejala →</a></article>
     <article class="panel stat"><span>Jenis Kerusakan Aktif</span><strong><?= dashboardCount($stats['kerusakan']) ?></strong><a href="data_kerusakan.php">Kelola kerusakan →</a></article>
     <article class="panel stat"><span>Aturan Aktif</span><strong><?= dashboardCount($stats['aturan']) ?></strong><a href="basis_aturan.php">Kelola aturan →</a></article>
-    <article class="panel stat"><span>Total Konsultasi</span><strong><?= dashboardCount($stats['konsultasi']) ?></strong><span>Riwayat konsultasi</span></article>
+    <article class="panel stat"><span>Total Konsultasi</span><strong><?= dashboardCount($stats['konsultasi']) ?></strong><a href="riwayat.php">Lihat riwayat →</a></article>
   </section>
   <section class="panel">
     <h2>Konsultasi Terbaru</h2>
