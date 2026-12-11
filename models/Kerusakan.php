@@ -6,8 +6,9 @@ class Kerusakan
     public function __construct(private PDO $db) {}
     public function getAll(string $keyword = ''): array
     {
-        $stmt = $this->db->prepare("SELECT * FROM kerusakan WHERE kode_kerusakan LIKE :q OR nama_kerusakan LIKE :q ORDER BY id_kerusakan DESC");
-        $stmt->execute([':q' => '%' . trim($keyword) . '%']);
+        $stmt = $this->db->prepare("SELECT * FROM kerusakan WHERE kode_kerusakan LIKE :kode_q OR nama_kerusakan LIKE :nama_q ORDER BY id_kerusakan DESC");
+        $term = '%' . trim($keyword) . '%';
+        $stmt->execute([':kode_q' => $term, ':nama_q' => $term]);
         return $stmt->fetchAll();
     }
     public function getById(int $id): ?array
