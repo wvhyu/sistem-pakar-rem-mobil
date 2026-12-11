@@ -32,6 +32,7 @@ function dashboardCount(int $value): string { return number_format($value, 0, ',
     <a href="dashboard.php">Dashboard</a> ·
     <a href="data_gejala.php">Data Gejala</a> ·
     <a href="basis_aturan.php">Basis Aturan</a> ·
+    <?php if (($user['role'] ?? '') === 'administrator'): ?><a href="akun_pakar.php">Manajemen Akun</a> ·<?php endif; ?>
     <span><?= e($user['nama'] ?? 'Staf') ?> (<?= e(ucfirst($user['role'] ?? '')) ?>)</span>
     <form class="inline" method="post" action="logout.php">
       <input type="hidden" name="_csrf" value="<?= e(csrf_token()) ?>">
