@@ -4,7 +4,7 @@ require_once __DIR__ . '/../config/autoload.php';
 require_once __DIR__ . '/../config/Auth.php';
 
 if (Auth::check()) {
-    header('Location: data_gejala.php');
+    header('Location: dashboard.php');
     exit;
 }
 
@@ -15,7 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $username = (string)($_POST['username'] ?? '');
     $password = (string)($_POST['password'] ?? '');
     if ($controller->login($username, $password)) {
-        header('Location: data_gejala.php');
+        header('Location: dashboard.php');
         exit;
     }
     $pesan = 'Username atau password salah, atau akun tidak aktif.';
